@@ -39,7 +39,7 @@ Users should be able to:
 
 ### What I learned
 
-Working with Dates in JS, How to valiate a form espescially in the context of ReactJS. This was a fun project to work on and a little bit challenging one. It helps me to work more with ContextAPI and useEffects, I also learn how to prevent useEffect from running on initial render.
+Working with Dates in JS, How to validate a form, especially in the context of ReactJS. This was a fun project to work on and a little bit challenging one. It helps me to work more with ContextAPI and useEffects, I also learn how to prevent useEffect from running on initial render.
 
 ## Author
 

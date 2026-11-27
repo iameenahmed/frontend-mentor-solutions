@@ -35,7 +35,7 @@ const Testimonials = () => {
               <cite className="font-Fraunces font-bold not-italic text-VeryDarkDesaturatedBlue">
                 Thomas S.
                 <span className="block font-Barlow text-base font-semibold leading-loose text-GrayishBlue">
-                  Cheif Operating Officer
+                  Chief Operating Officer
                 </span>
               </cite>
             </footer>

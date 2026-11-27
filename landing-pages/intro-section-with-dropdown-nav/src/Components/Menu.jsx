@@ -1,6 +1,6 @@
 import arrowDownIcon from "../assets/icon-arrow-down.svg";
 import todoIcon from "../assets/icon-todo.svg";
-import calenderIcon from "../assets/icon-calendar.svg";
+import calendarIcon from "../assets/icon-calendar.svg";
 import remindersIcon from "../assets/icon-reminders.svg";
 import planningIcon from "../assets/icon-planning.svg";
 import { useState } from "react";
@@ -41,7 +41,7 @@ function Menu() {
                 <img src={todoIcon} alt="todo icon" /> Todo list
               </li>
               <li className="flex items-center gap-4 hover:text-AlmostBlack">
-                <img src={calenderIcon} alt="calender icon" /> Calender
+                <img src={calendarIcon} alt="calendar icon" /> Calendar
               </li>
               <li className="flex items-center gap-4 hover:text-AlmostBlack">
                 <img src={remindersIcon} alt="reminder icon" />
